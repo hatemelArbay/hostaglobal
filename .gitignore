@@ -1,0 +1,22 @@
+# Environment files — do not commit secrets
+.env
+.env.*
+.env.development
+.env.production
+.env.local
+.env.*.local
+
+# Dependencies and build
+node_modules/
+build/
+dist/
+
+# Logs and OS
+*.log
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

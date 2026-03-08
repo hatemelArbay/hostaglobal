@@ -1,0 +1,14 @@
+---
+description: Dropdown/Select components should have min height 44px
+globs: ["**/*.js", "**/*.jsx", "**/*.tsx"]
+alwaysApply: false
+---
+
+# Dropdown/Select Minimum Height
+
+When adding MUI Select or FormControl with Select components in this project, always apply:
+
+- **FormControl**: `sx={{ minHeight: "44px", "& .MuiSelect-select": { minHeight: "44px", display: "flex", alignItems: "center" }, "& .MuiMenuItem-root": { minHeight: "44px" } }}`
+- **Select**: `sx={{ minHeight: "44px" }}` and `MenuProps={{ PaperProps: { sx: { "& .MuiMenuItem-root": { minHeight: "44px" } } } }}`
+
+This ensures consistent 44px minimum height for all dropdown menus across the system.
